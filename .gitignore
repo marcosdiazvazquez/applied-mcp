@@ -155,3 +155,12 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Project-specific: private notes, local secrets, Wrangler state, sheet exports, Google keys
+CLAUDE.md
+CLAUDE.local.md
+.dev.vars
+.wrangler/
+*.csv
+*service-account*.json
+secrets/
